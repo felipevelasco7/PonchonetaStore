@@ -1,4 +1,10 @@
 {
+  "name": "ponchoneta-ecommerce",
+  "version": "1.0.0",
+  "main": "back/server.js",
+  "scripts": {
+    "start": "node back/server.js"
+  },
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^16.5.0",
